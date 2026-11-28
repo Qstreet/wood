@@ -4,4 +4,4 @@ Woodworking plans.
 
 ## Pages
 
-- [Barstool 3D](https://raw.githack.com/Qstreet/wood/main/barstool-3d.html)
+- [Barstool 3D](https://raw.githack.com/qstreet/wood/main/barstool-3d.html)
